@@ -76,4 +76,4 @@ No hubo clase
 En esta clase realizamos análisis de varianza con el archivo Datos_Rascon_anova.csv
 y se realizao prueba de Tuckey
 
-:graduate: 27 de Octubre de 2026: Examen de la materia
+:recycle: 27 de Octubre de 2026: Examen de la materia
