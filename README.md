@@ -47,7 +47,7 @@ enlace.
 Creamos un perfíl publico de la cuenta de usuario y dimos un recorrido por
 los diferentes componentes o estructura de la plataforma.
 
-*Semana 2; 11 de Agosto de 2026: 
+:mushroom: Semana 2; 11 de Agosto de 2026: 
 Prueba de RStudio
 Realizamos una prueba utilizando RStudio para crear nuestro primer script
 Importamos una base de datos desde excel.
