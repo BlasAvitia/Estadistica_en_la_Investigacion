@@ -52,28 +52,28 @@ Prueba de RStudio
 Realizamos una prueba utilizando RStudio para crear nuestro primer script
 Importamos una base de datos desde excel.
 
-*Semana 3; 18 de Agosto de 2026: 
+:evergreen_tree: Semana 3; 18 de Agosto de 2026: 
 Realizamos un ejercicio en RStudio, creando el archivo en el cual
 hicimos prueba de shapiro y se realizaron gráficas, utilizamos la función read.csv
 utilizando los datos del archivo vivero.csv
 
-*Semana 4; 25 de Agosto de 2026: 
+:palm: Semana 4; 25 de Agosto de 2026: 
 No hubo clase
 
-*Semana 5; 01 de Septiembre de 2026: 
+:seedling: Semana 5; 01 de Septiembre de 2026: 
 Seguimos trabajando con el archivo vivero.csv, donde realizamos histogramas
 calculamos media, desviación estandar, varianza e utilizamos la herramienta
 boxplot.
 
-*Semana 6; 08 de Septiembre de 2026:
+:deciduous_tree: Semana 6; 08 de Septiembre de 2026:
 En esta sesión realizamos una prueba de correlación no paramétrica
 por el método de Pearson con los datos del archivo vivero.csv. 
 
-*Semana 7; 15 de Septiembre de 2026:
+:seedling: Semana 7; 15 de Septiembre de 2026:
 No hubo clase
 
-*Semana 8; 22 de Septiembre de 2026:
+:chart_with_upwards_trend: Semana 8; 22 de Septiembre de 2026:
 En esta clase realizamos análisis de varianza con el archivo Datos_Rascon_anova.csv
 y se realizao prueba de Tuckey
 
-* 27 de Ovtubre de 2026: Examen de la materia
+:warning: 27 de Octubre de 2026: Examen de la materia
