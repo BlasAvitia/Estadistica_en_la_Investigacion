@@ -57,7 +57,7 @@ Realizamos un ejercicio en RStudio, creando el archivo en el cual
 hicimos prueba de shapiro y se realizaron gráficas, utilizamos la función read.csv
 utilizando los datos del archivo vivero.csv
 
-:palm: Semana 4; 25 de Agosto de 2026: 
+:palm_tree: Semana 4; 25 de Agosto de 2026: 
 No hubo clase
 
 :seedling: Semana 5; 01 de Septiembre de 2026: 
