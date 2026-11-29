@@ -37,7 +37,7 @@ pasword Arellano79
 El curso se realizó en 8 semanas, iniciando el 04 de Agosto de
 2026 y finalizando el 22 de Spetiembre de 2026.
 
-:zap:Semana 1; 04 de Agosto de 2026: 
+:start:Semana 1; 04 de Agosto de 2026: 
 Creación del repositorio Github
 La primera sesión del curso comenzamos conociendo la plataforma Github
 el programa Rstudio y la forma en que podemos trabajar en Rstudio
