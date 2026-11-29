@@ -69,11 +69,11 @@ boxplot.
 En esta sesión realizamos una prueba de correlación no paramétrica
 por el método de Pearson con los datos del archivo vivero.csv. 
 
-:seedling: Semana 7; 15 de Septiembre de 2026:
+:star: Semana 7; 15 de Septiembre de 2026:
 No hubo clase
 
 :chart_with_upwards_trend: Semana 8; 22 de Septiembre de 2026:
 En esta clase realizamos análisis de varianza con el archivo Datos_Rascon_anova.csv
 y se realizao prueba de Tuckey
 
-:warning: 27 de Octubre de 2026: Examen de la materia
+:dead: 27 de Octubre de 2026: Examen de la materia
