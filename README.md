@@ -75,3 +75,5 @@ No hubo clase
 *Semana 8; 22 de Septiembre de 2026:
 En esta clase realizamos análisis de varianza con el archivo Datos_Rascon_anova.csv
 y se realizao prueba de Tuckey
+
+* 27 de Ovtubre de 2026: Examen de la materia
